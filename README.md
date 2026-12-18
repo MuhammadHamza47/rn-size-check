@@ -15,6 +15,8 @@ Point it at your Android `.aab` or `.apk` and get one report for the whole app: 
 
 **🌐 Try it in your browser: [rn-size-check-web.vercel.app](https://rn-size-check-web.vercel.app)** (no install; your file is never uploaded)
 
+**Links:** [Portfolio case study](https://muhammadhamza.io/work/rn-size-check) · [Portfolio](https://muhammadhamza.io) · [npm](https://www.npmjs.com/package/rn-size-check) · [GitHub](https://github.com/MuhammadHamza47/rn-size-check)
+
 > **Status:** v0.7.2. Android AAB/APK, iOS .ipa (beta), and GitHub Action. Feedback very welcome!
 
 ## Example
